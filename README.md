@@ -2,7 +2,7 @@
   
 # Hi, I'm Yogesh 👋
 
-I'm a Devops Engineer, works on application and infrastructure support for core banking systems. I have over 5+ years of experience, mostly with Finacle.
+I'm a Devops Engineer, works on application and infrastructure support for core banking systems. I have over 5+ years of experience, mostly with Finacle - an Infosys Banking Product.
 
 </div>
 
